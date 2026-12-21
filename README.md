@@ -3,14 +3,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&text=Backend%20Developer&fontSize=80&fontAlignY=35&desc=Junho%20Jang's%20Portfolio&descAlignY=55&descSize=20&color=0:BBFDE3,50:57E0F4,100:A38BFE&textColor=2D3748&descColor=4A5568" />
 </div>
 
-
-<h1 align="center">안녕하세요, 백엔드 개발자 장준호 입니다.</h1>
-
-<p align="center">
-  <strong>항상 발전하려고 노력하며, 새로운 것을 탐구하는 신입 개발자입니다.</strong><br/>
-  <em>빠른 슥듭능력이 강점입니다.</em>
-</p>
-
 <div align="center">
   <a href="mailto:holelung@gmail.com">
     <img src="https://img.shields.io/badge/Email-holelung@gmail.com-blue?style=flat-square&logo=gmail&logoColor=white"/>
