@@ -68,15 +68,10 @@
 
 ---
 
-## 🏫 Education
-명지전문대학(2020.03 ~ 2025.02)
-KH 정보교육원 (2024.12 ~ 2025.07)
----
-
 <div align="center">
 
 ## 📊 GitHub Stats
-<img src="https://github-readme-stats.vercel.app/api?username=holelung&show_icons=true&theme=tokyonight" height="200"/><br/>
+<img src="https://github-readme-stats.vercel.app/api?username=holelung&show_icons=true&theme=tokyonight" height="200"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=holelung&layout=compact&theme=tokyonight" height="200"/>
 
 </div>
